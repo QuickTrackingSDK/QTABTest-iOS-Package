@@ -1,0 +1,6 @@
+framework module QTABTestSDK {
+  umbrella header "QTABTestSDK.h"
+  export *
+
+  module * { export * }
+}
