@@ -7,7 +7,7 @@ let package = Package(
     products: [.library(name: "QTABTestSDK", targets: ["QTABTestLinkage"])],
     dependencies: [
         .package(
-            url: "ssh://git@github.com/QuickTrackingSDK/QTCommon-iOS-Package.git",
+            url: "https://github.com/QuickTrackingSDK/QTCommon-iOS-Package.git",
             "1.10.6"..<"1.10.8"
         ),
     ],
