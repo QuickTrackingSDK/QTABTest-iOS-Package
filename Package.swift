@@ -8,7 +8,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/QuickTrackingSDK/QTCommon-iOS-Package.git",
-            "1.10.6"..<"1.10.8"
+            "1.10.6"..<"1.10.9"
         ),
     ],
     targets: [

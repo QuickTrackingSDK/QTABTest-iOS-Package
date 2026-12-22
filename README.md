@@ -1,11 +1,11 @@
 # Quick Tracking iOS A/B 实验 Swift Package
 
-本仓库提供 Quick Tracking A/B 实验 SDK，最低支持 iOS 15.0。SwiftPM 产品和 Swift 模块均为 `QTABTestSDK`。推荐使用 SwiftPM `1.4.7`，其中包含 A/B 实验 SDK `1.4.6`，并通过 HTTPS 拉取 QTCommon。 [1.4.7 标签](https://github.com/QuickTrackingSDK/QTABTest-iOS-Package/tree/1.4.7)
+本仓库提供 Quick Tracking A/B 实验 SDK，最低支持 iOS 15.0。SwiftPM 产品和 Swift 模块均为 `QTABTestSDK`。SwiftPM 包 `1.4.8` 包含 A/B 实验 SDK `1.4.6`，并通过 HTTPS 拉取 QTCommon。 [1.4.8 标签](https://github.com/QuickTrackingSDK/QTABTest-iOS-Package/tree/1.4.8)
 
 ## 在 Xcode 接入
 
-1. 在 **File → Add Package Dependencies…** 中添加 `https://github.com/QuickTrackingSDK/QTABTest-iOS-Package.git`，选择 **Exact Version** `1.4.7`，并将 `QTABTestSDK` 产品添加到 App target。
-2. 用同样方式添加 `https://github.com/QuickTrackingSDK/QTCommon-iOS-Package.git`，选择 **Exact Version** `1.10.7`，并将 `QTCommonSDK` 产品添加到 App target。ABTest 包允许解析 `1.10.6..<1.10.8`，两个产品共用同一份 QTCommon。 [QTCommon 接入说明](https://github.com/QuickTrackingSDK/QTCommon-iOS-Package)
+1. 在 **File → Add Package Dependencies…** 中添加 `https://github.com/QuickTrackingSDK/QTABTest-iOS-Package.git`，选择 **Exact Version** `1.4.8`，并将 `QTABTestSDK` 产品添加到 App target。
+2. 用同样方式添加 `https://github.com/QuickTrackingSDK/QTCommon-iOS-Package.git`，建议选择 **Exact Version** `1.10.8`，并将 `QTCommonSDK` 产品添加到 App target。已有 App 也可选择 `1.10.6` 或 `1.10.7`。ABTest 包的 QTCommon 依赖范围为 `1.10.6..<1.10.9`，两个产品共用同一份 QTCommon。 [QTCommon 接入说明](https://github.com/QuickTrackingSDK/QTCommon-iOS-Package)
 3. 在该 App target 的 **Build Settings → Other Linker Flags** 中保留 `$(inherited)` 和已有参数，为所用构建配置添加 `-ObjC`，以链接 SDK 的 Objective-C 分类。
 
 ## 在 Swift 中初始化
