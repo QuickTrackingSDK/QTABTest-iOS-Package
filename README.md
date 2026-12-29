@@ -2,8 +2,6 @@
 
 本仓库提供 Quick Tracking A/B 实验 SDK，最低支持 iOS 15.0。SwiftPM 产品和 Swift 模块均为 `QTABTestSDK`。[SwiftPM 包 1.4.7](https://github.com/QuickTrackingSDK/QTABTest-iOS-Package/tree/1.4.7) 包含 A/B 实验 SDK `1.4.7`，并通过 HTTPS 拉取 QTCommon。
 
-> **已有项目升级**　原 SwiftPM 包 `1.4.7` 和 `1.4.8` 均包含 SDK `1.4.6`。本次更新了 `1.4.7` 标签并移除了 `1.4.8` 标签。请检查项目的版本约束和 `Package.resolved`，重新解析后核对锁定的提交与当前 `1.4.7` 标签一致。
-
 ## 在 Xcode 接入
 
 1. 在 **File → Add Package Dependencies…** 中添加 `https://github.com/QuickTrackingSDK/QTABTest-iOS-Package.git`，选择 **Exact Version** `1.4.7`，并将 `QTABTestSDK` 产品添加到 App target。
